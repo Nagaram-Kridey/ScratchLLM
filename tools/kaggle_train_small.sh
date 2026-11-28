@@ -13,6 +13,11 @@ DATA=$(dirname "$(find /kaggle/input -path '*data/train.bin' | head -1)")
 TOKENIZER=$(find /kaggle/input -name tokenizer.json | head -1)
 PREVIOUS=$(find /kaggle/input -path '*run/ckpt.pt' | head -1 || true)
 echo "data: $DATA  tokenizer: $TOKENIZER  previous: ${PREVIOUS:-none}"
+# Once pretraining has reached max_steps, this notebook moves on to chat tuning.
+if [ -n "$PREVIOUS" ] && python -c "import json,sys,tomllib; sys.exit(json.loads(open(sys.argv[1]).read().splitlines()[-1])['step'] < tomllib.load(open('configs/small.toml','rb'))['train']['max_steps'])" "$(dirname "$PREVIOUS")/log.jsonl"; then
+  echo "pretraining is complete; running chat tuning"
+  exec bash tools/kaggle_chat_small.sh
+fi
 # Training reads 128 random windows per step; /kaggle/input is slow at random reads, so copy
 # the token files to local disk first (about 6 GB).
 time cp -r "$DATA" /tmp/data
