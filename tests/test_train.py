@@ -6,7 +6,7 @@ import pytest
 import torch
 
 from scratchllm.config import ModelConfig, TrainConfig
-from scratchllm.train import TrainingDiverged, load_model, lr_at, train
+from scratchllm.train import TrainingDiverged, export_model, load_model, lr_at, train
 
 MODEL = ModelConfig(2, 32, 2, 300, 16)
 TRAIN = TrainConfig(
@@ -102,6 +102,43 @@ def test_load_model(data_dir, tmp_path):
     assert not model.training
     state = _weights(tmp_path / "run")
     assert torch.equal(model.embed.weight, state["embed.weight"])
+
+
+class _Payload:
+    """Stands in for code hidden in a downloaded checkpoint."""
+
+
+def test_load_model_refuses_pickled_objects(data_dir, tmp_path):
+    train(MODEL, TRAIN, data_dir, tmp_path / "run")
+    ckpt = torch.load(tmp_path / "run" / "ckpt.pt", weights_only=False)
+    ckpt["extra"] = _Payload()
+    torch.save(ckpt, tmp_path / "bad.pt")
+    with pytest.raises(Exception, match="(?i)weights_only|unpickl"):
+        load_model(tmp_path / "bad.pt")
+
+
+def test_export_keeps_only_weights_and_settings(data_dir, tmp_path):
+    train(MODEL, TRAIN, data_dir, tmp_path / "run")
+    out = tmp_path / "model.pt"
+    export_model(tmp_path / "run" / "ckpt.pt", out)
+    saved = torch.load(out, weights_only=True)
+    assert set(saved) == {"model", "model_cfg"}
+    assert all(t.dtype == torch.float16 for t in saved["model"].values())
+    assert out.stat().st_size < (tmp_path / "run" / "ckpt.pt").stat().st_size / 2
+
+
+def test_exported_model_gives_the_same_output(data_dir, tmp_path):
+    train(MODEL, TRAIN, data_dir, tmp_path / "run")
+    ckpt = tmp_path / "run" / "ckpt.pt"
+    export_model(ckpt, tmp_path / "half.pt")
+    export_model(ckpt, tmp_path / "full.pt", dtype=torch.float32)
+    tokens = torch.tensor([list(range(10, 26))])
+    original = load_model(ckpt)(tokens)[0]
+    half = load_model(tmp_path / "half.pt")
+    assert half.cfg == MODEL
+    assert next(half.parameters()).dtype == torch.float32
+    assert torch.allclose(half(tokens)[0], original, atol=1e-2)
+    assert torch.equal(load_model(tmp_path / "full.pt")(tokens)[0], original)
 
 
 def test_amp_dtype_by_device(monkeypatch):

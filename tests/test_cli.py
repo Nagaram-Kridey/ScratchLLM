@@ -67,6 +67,18 @@ def test_sample_prints_prompt_and_more(work, capsys):
     assert out.startswith("once upon") and len(out.strip()) > len("once upon")
 
 
+def test_export_then_sample(work, capsys):
+    out = work / "export" / "model.pt"
+    assert cli.main(["export", "--ckpt", str(work / "run" / "ckpt.pt"), "--out", str(out)]) == 0
+    assert out.is_file()
+    capsys.readouterr()
+    assert cli.main([
+        "sample", "--ckpt", str(out), "--tokenizer", str(work / "tok.json"),
+        "--prompt", "once upon", "--max-new", "8",
+    ]) == 0
+    assert capsys.readouterr().out.startswith("once upon")
+
+
 def test_eval_writes_result(work):
     out = work / "results" / "eval.json"
     assert cli.main([

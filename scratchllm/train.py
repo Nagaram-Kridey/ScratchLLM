@@ -75,11 +75,22 @@ def _load(path, device="cpu") -> dict:
 
 
 def load_model(ckpt_path, device: str = "cpu") -> Model:
-    """Rebuild a model from a checkpoint, in eval mode."""
-    ckpt = _load(ckpt_path, device)
+    """Rebuild a model from a training checkpoint or an exported file, in eval mode.
+    Loads tensors and plain values only, so a downloaded file cannot run code."""
+    ckpt = torch.load(ckpt_path, map_location=device, weights_only=True)
     model = Model(ModelConfig(**ckpt["model_cfg"])).to(device)
-    model.load_state_dict(ckpt["model"])
+    model.load_state_dict(ckpt["model"])  # float16 weights are widened to the model's float32
     return model.eval()
+
+
+def export_model(ckpt_path, out_path, dtype=torch.float16) -> None:
+    """Write the weights and model settings of a checkpoint, without optimizer or training
+    state: the file to publish. float16 halves the size again."""
+    ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=True)
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    weights = {name: t.to(dtype) if t.is_floating_point() else t for name, t in ckpt["model"].items()}
+    torch.save({"model": weights, "model_cfg": ckpt["model_cfg"]}, out_path)
 
 
 @torch.no_grad()

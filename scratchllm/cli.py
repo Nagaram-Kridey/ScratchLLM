@@ -5,6 +5,8 @@ import math
 import sys
 from pathlib import Path
 
+import torch
+
 from . import evals
 from .chat_format import chat_reply, chat_transform, prepare_chat
 from .config import load_config
@@ -12,7 +14,7 @@ from .data import prepare, read_text_docs
 from .registry import RegistryError, load_registry, render_licences, verify
 from .sample import generate
 from .tokenizer import Tokenizer
-from .train import TrainingDiverged, load_model, pick_device, train
+from .train import TrainingDiverged, export_model, load_model, pick_device, train
 
 _EVAL_BATCHES, _EVAL_BATCH_SIZE, _EVAL_SEED = 50, 16, 1234
 
@@ -109,6 +111,12 @@ def _chat(args) -> int:
     return 0
 
 
+def _export(args) -> int:
+    export_model(args.ckpt, args.out, torch.float32 if args.float32 else torch.float16)
+    print(f"wrote {args.out} ({Path(args.out).stat().st_size / 1e6:.1f} MB)")
+    return 0
+
+
 def _eval(args) -> int:
     model, tok = _load(args)
     data = Path(args.data)
@@ -200,6 +208,11 @@ def _parser() -> argparse.ArgumentParser:
     sub.add_argument("--prompts", default="evals/prompts.txt")
     sub.add_argument("--chat", action="store_true")
     sub.add_argument("--chat-set", default="evals/chat_set.jsonl")
+
+    sub = command("export", _export, "write a checkpoint's weights and settings only, for publishing")
+    sub.add_argument("--ckpt", required=True)
+    sub.add_argument("--out", required=True)
+    sub.add_argument("--float32", action="store_true", help="keep full precision (twice the size)")
     return parser
 
 
