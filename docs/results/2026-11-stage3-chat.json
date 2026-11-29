@@ -1,0 +1,331 @@
+{
+  "chat": [
+    {
+      "correct": true,
+      "question": "What sound does a dog make?",
+      "reply": "A dog makes a sound by using its teeth to make a noise called a bark. It can be loud or soft, depending on the breed and size of the dog.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What sound does a cat make?",
+      "reply": "A cat makes a sound by using vibrations in the air, like a heartbeat or a whistle.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What sound does a cow make?",
+      "reply": "A cow makes a sound when it beats its mother. When it beats its mother, it's a cow.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What animal gives us milk?",
+      "reply": "The milk of animals is called milk. It's the stuff our bodies need to grow and develop.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What animal says quack?",
+      "reply": "Quack is a type of animal that is often used in traditional medicine to treat a variety of health conditions, such as arthritis, diabetes, and heart disease.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "Where do fish live?",
+      "reply": "Fish live in oceans, lakes, and rivers. They can also live in forests and on land.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What do bees make?",
+      "reply": "Calls for food are made by bees. They are attracted to food, and they use their sense of smell to find it.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "How many legs does a dog have?",
+      "reply": "The number of legs a dog has varies depending on the breed and size of the dog. Generally, dogs with a high-powered breed tend to have more legs than those with a low-powered breed, but they can also have different numbers of legs depending on their breed and size.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What animal has a very long neck?",
+      "reply": "A dog, cat, or something else has a very long neck.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What do birds use to fly?",
+      "reply": "Birds use to fly to find food, drink, and rest. They also use their wings to fly.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What colour is the sky on a sunny day?",
+      "reply": "The sky on a sunny day is usually green, with a high of 75°F and a low of 50°F.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What colour is grass?",
+      "reply": "Grass is a type of plant that produces a dark, leafy green colour. It's often used in clothing, furniture, and other everyday items.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What colour is snow?",
+      "reply": "Snow is a type of snow that is usually white, but can also be pink, orange, and even black.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What colour is a banana?",
+      "reply": "A banana is a dark green or a deep red.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What colour is milk?",
+      "reply": "Brown milk is usually creamy, creamy, and creamy.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What do you use to cut paper?",
+      "reply": "To cut paper, you'll use a knife, a spatula, and a spatula. You can also use a spatula or a spatula-sized container to hold the paper.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What do you sleep on at night?",
+      "reply": "At night, you sleep on your back, usually with a pillow or a sleep mask.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What do you wear on your feet?",
+      "reply": "On your feet, you might wear a hat, scarf, or a pair of shoes with good arch support.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What do you use to write on paper?",
+      "reply": "To write on paper, you use a notebook, a notebook, or a piece of paper. You write down your thoughts and feelings, and then write them down in your own words.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What do you drink water from?",
+      "reply": "Water is usually water that is boiled, boiled, or boiled in a pot, and then boiled again.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is one plus one?",
+      "reply": "One plus one is a number that is equal to zero. One plus one is a number that is equal to zero.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is two plus two?",
+      "reply": "Two plus two is a unit of area, which is equal to the area of the Earth's surface.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is three plus two?",
+      "reply": "Three plus two is a number that is three times the number of times the previous number is multiplied by 2.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is five plus five?",
+      "reply": "The five plus five is a unit of area, or area of the Earth that is equal to the area of the sun and the moon.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What number comes after three?",
+      "reply": "The number three comes after three.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What number comes after nine?",
+      "reply": "The number nine is a popular number in many cultures. It's also used in many other ways, such as as a way to signify the end of a journey or to signify the end of a journey.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What number comes before six?",
+      "reply": "The number six is the number of times six is divided by six.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "How many days are in a week?",
+      "reply": "In a week, the number of days in a week is equal to the number of days in a year.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "How many fingers are on one hand?",
+      "reply": "The number of fingers on one hand is 0.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.0001.000",
+      "stopped": false
+    },
+    {
+      "correct": false,
+      "question": "What is ten take away one?",
+      "reply": "One take away is that you can't get rid of the other. You can't get rid of the other.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is the opposite of hot?",
+      "reply": "Hot is a type of heat that is released when you're not hot. This is often due to the body's natural cooling process, such as sweating or sweating in cold temperatures.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is the opposite of big?",
+      "reply": "Great. Big is a word that means to be bigger or to be smaller.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is the opposite of up?",
+      "reply": "The opposite of down is down. Down is a verb that means to go up or down.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is the opposite of day?",
+      "reply": "The opposite of day is sleep. It's a state of rest and relaxation that occurs when you're not getting enough sleep.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is the opposite of happy?",
+      "reply": "The opposite of sad is sad. It's a feeling of sadness that can't be expressed by words.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is the opposite of fast?",
+      "reply": "The opposite of fast is that it's faster than the fastest route.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is the opposite of wet?",
+      "reply": "The opposite of wet is dry. It's a common term for the opposite of wet.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is the opposite of open?",
+      "reply": "Open refers to a situation where you have no control over the other party's behavior, and you can't control it.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is the opposite of light?",
+      "reply": "Light is a form of energy that is not visible to the human eye, but can be seen by the human eye.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is the opposite of full?",
+      "reply": "Full is a word that means to be full or to be full. It's a verb that means to be full or to be full.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is a river?",
+      "reply": "A river is a natural river that runs through the Earth's crust and is often called the \"Great Pacific Garbage Patch.\"",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is a tree?",
+      "reply": "A tree is a group of plants that are related by a common root system. It's a group of plants that are related by a common root system.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is rain?",
+      "reply": "Rain is a type of energy that falls as rain, usually in the form of rain, snow, or hail.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is the sun?",
+      "reply": "The sun is the main energy source for most of the world's population, and it's a natural source for many plants and animals.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is a book?",
+      "reply": "A book is a book that you can read, usually in a bookstore or online.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is a house?",
+      "reply": "A house is a place where you live, usually with a family and friends.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is a chair?",
+      "reply": "A chair is a type of furniture that is used for sitting, standing, and talking. It's usually made of wood or metal and can be a comfortable and comfortable space.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is a baby?",
+      "reply": "A baby is a baby. It's a baby. It's a baby.",
+      "stopped": true
+    },
+    {
+      "correct": true,
+      "question": "What is a school?",
+      "reply": "A school is a place where students learn and learn at their own pace.",
+      "stopped": true
+    },
+    {
+      "correct": false,
+      "question": "What is a doctor?",
+      "reply": "A doctor is a doctor who specializes in treating diseases, such as cancer, heart disease, and diabetes.",
+      "stopped": true
+    }
+  ],
+  "chat_score": 0.32,
+  "chat_stopped": 0.98,
+  "perplexity": 13.592496180302634,
+  "samples": [
+    "Once upon a time, there was a little dog named Panda, and the dog ran slowly through the forest, trying to get at the cats. Panda ran to get at the cats, and the dog ran, eventually killing the dog. But the dog ran and was eaten by the dog, and the dog ran again, killing the dog. But, as the dog ran again, the dog ran again, and the dog ran again. The dog ran again, and the dog ran again. However, the dog ran again, and the dog ran again, and the dog ran again, and the dog ran again. So, the dog ran again",
+    "One day, a girl named Lily went to the park and could find her classmates playing in the park. She quickly returned and started playing, and Lily was excited to see how the kids played. She even had her mom and dad play together! It was a great time for motherhood and learning. Learning and playing together is key to developing love and family. Have a safe and enjoyable day at the park! Remember, the first day of school is a crucial time for kids to start developing their skills and relationships. Remember, it's okay to find time for activities and still have fun at the park. Good luck with your child's school trip",
+    "Tom had a big red ball. He could throw it around, but he was not sure if it was a good choice. He had to look into a substitute for a red ball, but the price was $10.\nToday, many teams use red balls as a replacement for balls that are expensive. They are also great for working out speed and accuracy. You can check the official website of the team you want to buy for their exact price and price. Always have a safe and reliable substitute, and don't hesitate to reach out if you have any other questions or need further assistance. You can also look into video games for a",
+    "The little cat was sad because her mom and dad had a big way to get her food. She also liked her mom and dad so much that they had to put her off to a food station for the rest of the night. She was also happy to have her mom and dad with her when her mom would be gone. She would have to wait and see if she could go on to another room. What a relief! She could still get her mom and dad out on the drive home, so her mom could go on to her next room and still get a good night's sleep. She might also want to try some",
+    "It was a sunny day, so the children used sunscreen and a hat. They also had a picnic lunch together, so the little ones could enjoy the new clothes. They also had a picnic lunch together, so the kids could make some delicious food together. They also made some delicious snacks like chocolate chip cookies and cheese. They also had some delicious snacks on hand at the picnic. Finally, they had a wonderful time together! They had a good time together! It was a great learning experience! They both enjoyed it! Have fun and happy learning! Have fun making your own picnic with your kids! Have fun making picn",
+    "Once there was a bird who could not pass the eyes of the crowd. It was a green heron. When the crowd was over, it asked the bird for a drink. The bird finally returned and brought it back with her. She then took the bird to the lake. It was quite a sight. It was so very beautiful that the crowd had to go back to the lake to see it again. Once again, it was a green heron. It was so beautiful that the crowd lost it. It was a beautiful sight to see. The birds that were around the lake were always around and the crowd was so strong that it",
+    "Mia and her mom went to the shop to buy a home for her family. “You can buy a home for your family if they have a house and a garden. If you have a garden, you can bring your own food, a pot, and blankets for your family. If you have a garden, you can also bring your own food, a refrigerator, and a water bottle.”\nAnother good option is to simply take a simple, easy-to-read journal and write down any words you don't know in the first person. This will help you see how the words you don't know are related to the material in your",
+    "The old man had a small boat. Every morning he would turn on the boat, get off, and start again. He could not stay, so he turned back, took off the boat, and started again. But this time he was full of excitement and wanted to go back to the boat. He was right. He could only stay for a short while, and the boat would eventually stop working. So, he turned back and went back to the boat. He had a few extra days, but the boat was over. He had a lot of fun and had a great time at the beach. He is very thankful for his time and his love",
+    "Ben found a shiny box under his bed. Inside the box, there were live animals and a warning. When the box finally opened, he was afraid to leave. But as he entered the room, the staff and classmates noticed that the box had been cleaned and had been returned to the room. They noticed a sign that the box had been contaminated with several bacteria. They removed the box and took the box to a laboratory for further analysis. They found that some of the bacteria had taken up residence in the box. The box was safe to return to the lab and the staff were happy to help. They also recommended that the box be returned to the lab for",
+    "A little rabbit lived in a hole near the big tree. One night, a hedgehog slept on the hedgehog's head, eating seeds. When the hedgehog returned, it too grewl. But the hedgehog's mother, a mouse, needed a safe haven away from the hedgehog. So the hedgehog tried to leave the hedgehog. But the mouse wasn't strong enough to do so, and the hedgehog ran away. Then, a few weeks later, the mouse found a safe spot to eat a hunk of wood. But the mouse had a better chance of finding food. The hedgehog ate a pile of wood in a",
+    "\"Can I play with you?\" asked the small bear. \"No, I'm not going to play with you,\" said the small bear. \"How can I help you today? Can you please give me some advice? I can help you set up a game on board, or tell you about a fun game you've been playing. Can you please tell me your mission statement or strategy for the game? I can suggest a few goals and challenges that you want to see your team move forward. What happens to your team's strategy after the game ends? You can also suggest activities and deadlines to help you reach your goals. I can",
+    "The rain fell all day, and Sam set her on the ground. When she had set her on the ground, she was overcome by the rain. She was so sorry to hear that, that she didn't know why. She felt sorry and sadness. She saw her sad state and then felt sorry for her. She was so sorry that she felt sorry and sadness. She can't understand the nature of her feelings or the feeling that she has. She might feel sad but not feel happy. She might be feeling sad because she doesn't know why she has sad feelings. She may feel sad because she doesn't have",
+    "Anna loved to draw. One day she drew a picture of a man with a bear on his shoulder. She then drew a picture of a bear on her shoulder. He was wearing a hooded outfit that was filled with fur and black. She also made a model of a cat on her chest. She then drew a woman standing on a box with a bear on her chest. She made a beautiful image by adding the bear to her chest and then adding the bear's hair. She also made a simple character portrait by drawing it on the chest and then adding the bear's hat. She also used a simple brush and a sketch pad",
+    "There was a frog who wanted to jump over the roof. He didn't have a way to help, but he could help by bringing a bird into his life and watching the frog jump over the roof. He could also help by bringing a pot of water to the frog and letting it swim. He didn't need to be a big player in the jumping process, but the frog could try to make it through the water. He could also help by letting the frog swim to the top of the roof and helping with the construction. He could also help by having a boat ride down the roof and helping the frog swim to the top.",
+    "The baby duck lost his mother. He looked at the duck and thought it was a joke. He then thought it was a funny story. The duck opened up a bit and it changed his mind. He now wishes the duck had been a joke. He can now tell the duck about the story by thinking about it. He can also tell the duck about his childhood by thinking about it. He can also tell the duck about a favorite childhood event or a favorite childhood story. The duck can now tell the duck about his childhood by thinking about it. He can also tell the duck about the theme he was known for. He can tell the duck",
+    "Once upon a time, a kind queen lived in a forest. However, the forest was too old to produce any fruit, and the queen would go into the forest and create a new plant. Once the new plant was established, the queen would care for the new plant in her own gardens. She would also take care of the other plants around her. This was a great way to develop into a beautiful woman in a beautiful way. However, it took many years of hard work and dedication before she would become a beautiful woman. After that, she would need to learn from her mistakes and develop her own ideas. Today, many women still use the",
+    "Jack was scared of the dark, but she loved her surroundings and the bright lights. She was so happy to have lights on her wall and be a part of the local community. She also loved being a part of the local community and having a safe and memorable time with her friends. She was so thankful to have lights on her wall and a safe spot for everyone to walk, run, and play. She was also very grateful to have a white noise machine in her room to reduce noise pollution. She was so thankful to have a safe and memorable time with her friends and family. She was so thankful to have lights on her wall and",
+    "The two friends found a big hill and decided to go to the park. They had to get out of the way and walk the other side. They made a smoothie on the hill and then spent the night at the park. They had to get back to their normal routine and eat some fresh fruit and vegetables. They also got some fresh fruit and some fresh flowers for their breakfast. They have been doing the park great things and have enjoyed the park for years. It is a great place to enjoy the park and have fun. What type of trip are you in? walking, cycling, taking a walk, or just going for a walk on the",
+    "Every day after school, the boy fed up with his sister and had a violent attack, especially when they had kids. It's a dangerous time for children. It's time for parents to take the lead in their child's education. Being involved in a child's education is an excellent way to help them make the transition. Good luck with that, and don't hesitate to reach out if you have any more questions. Remember, it's your responsibility to parent and child, and the sooner you start, the better it will be for your kids. Remember, the better you do, the more a parent will",
+    "The little girl opened the door and saw her mother. She was very happy to see her mother. She was so happy to see her mother and see her mother's beauty. She was so happy to see her mother's beauty. She was so excited by her mother's beauty. She loved seeing her mother's beauty and her mother's beauty. She also loved seeing her mother's beauty. She loved seeing her mother's beauty and seeing her mother's beauty. She loved seeing her mother's beauty and her mother's beauty. She loved seeing her mother's beauty and seeing her mother'"
+  ],
+  "unigram_loss": 6.52338093041774,
+  "val_loss": 2.609517889022827
+}
