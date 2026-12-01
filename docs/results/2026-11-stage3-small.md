@@ -9,7 +9,7 @@ Model: `small`, 109,529,856 parameters (12 layers, width 768, 12 heads, context 
 | Pretrain at the approved size | **Done.** All 19,000 planned steps of 131,072 tokens (2.49 billion tokens of FineWeb-Edu) over six 10.5-hour Kaggle sessions. Final held-out loss 3.101 (train 3.075). |
 | Chat-tune | **Done.** 100 steps from the pretrained weights, loss on assistant replies only. |
 | Run the evals | **Done.** Pretrained model: held-out loss 3.113 against a word-frequency baseline of 7.611 (perplexity 22.49). Chat model: chat score **32%**, and 98% of replies stopped with `<|end|>`. |
-| Publish code, weights, licence table, write-up | **Partly.** This write-up and the eval files are in the repo. The weights are only in the Kaggle notebook's output so far; publishing them is still the owner's decision. |
+| Publish code, weights, licence table, write-up | **Done.** The code, licence table, this write-up and the eval files are in the repo. The weights are the GitHub Release [`small-110m-v1`](https://github.com/Nagaram-Kridey/ScratchLLM/releases/tag/small-110m-v1): float16 base and chat models (219.1 MB each) and the tokenizer, under Apache-2.0, with SHA-256 hashes in the release notes. |
 
 Chat score against Stage 1: **32% (16 of 50) against 6% (3 of 50)** for `tiny`. The replies are now real English sentences on the topic of the question, and simple facts are often right ("Fish live in oceans, lakes, and rivers."). Counting and colours of named things are still wrong ("One plus one is a number that is equal to zero.").
 
