@@ -7,3 +7,7 @@ __pycache__/
 .superpowers/
 
 graphify-out/
+
+# the owner's study books and a design tool's settings: kept on disk, out of the repo
+course/
+.impeccable/
