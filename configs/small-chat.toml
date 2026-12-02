@@ -1,0 +1,20 @@
+# Chat tuning of the pretrained small model on Everyday Conversations (2,379 dialogues,
+# about 0.4 million tokens). 100 steps of 16,384 tokens is about four passes over the data,
+# close to the tiny model's chat run; a low learning rate keeps the pretrained knowledge.
+[model]
+n_layers = 12
+d_model = 768
+n_heads = 12
+vocab_size = 32000
+context = 1024
+
+[train]
+batch_size = 8
+grad_accum = 2
+lr = 1e-4
+warmup_steps = 10
+max_steps = 100
+weight_decay = 0.1
+eval_interval = 10
+eval_batches = 20
+seed = 1337
